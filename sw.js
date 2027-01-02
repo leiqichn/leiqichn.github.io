@@ -27,6 +27,8 @@ var precacheUrls = [
 
   '/',
 
+  '/2027-01-02-31d7462fb92c.html',
+
   '/2027-01-01-2c166f1729e8.html',
 
   '/2026-12-31-38119f274ecb.html',
@@ -34,8 +36,6 @@ var precacheUrls = [
   '/2026-12-30-b61e67395e66.html',
 
   '/2026-12-29-68331a453cc1.html',
-
-  '/2026-12-28-944ecdadf93e.html',
 
 ];
 toolbox.precache(precacheUrls);
